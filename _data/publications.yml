@@ -29,6 +29,13 @@
 full:
   - year: 2027
     papers:
+      - title: "DRL-Driven Traffic-Aware MU-MIMO Scheduling for Immersive Video over Open RAN"
+        areas: ["Mobile immersive computing"]
+        authors: "Jiongyu Dai, Seonghoon Park, Haining Wang, and Lingjia Liu"
+        venue: "IEEE INFOCOM 2027 - IEEE Conference on Computer Communications"
+        abbr: "INFOCOM"
+        type: conference
+        proceedings: "IEEE INFOCOM"
       - title: "Marionette: Mobile-to-Mobile Live 3D Telepresence via Animatable Gaussian Avatars"
         slug: marionette
         areas: ["Mobile immersive computing", "On-device 3DGS"]
@@ -39,14 +46,6 @@ full:
         type: conference
         proceedings: "ACM/IEEE SenSys"
         thumbnail: "assets/img/publications/2027-sensys-marionette.png"
-      - title: "DRL-Driven Traffic-Aware MU-MIMO Scheduling for Immersive Video over Open RAN"
-        areas: ["Mobile immersive computing"]
-        authors: "Jiongyu Dai, Seonghoon Park, Haining Wang, and Lingjia Liu"
-        venue: "IEEE INFOCOM 2024 - IEEE Conference on Computer Communications"
-        abbr: "INFOCOM"
-        type: conference
-        proceedings: "IEEE INFOCOM"
-
 
   - year: 2026
     papers:
