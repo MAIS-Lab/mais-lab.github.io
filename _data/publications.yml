@@ -39,6 +39,14 @@ full:
         type: conference
         proceedings: "ACM/IEEE SenSys"
         thumbnail: "assets/img/publications/2027-sensys-marionette.png"
+      - title: "DRL-Driven Traffic-Aware MU-MIMO Scheduling for Immersive Video over Open RAN"
+        areas: ["Mobile immersive computing"]
+        authors: "Jiongyu Dai, Seonghoon Park, Haining Wang, and Lingjia Liu"
+        venue: "IEEE INFOCOM 2024 - IEEE Conference on Computer Communications"
+        abbr: "INFOCOM"
+        type: conference
+        proceedings: "IEEE INFOCOM"
+
 
   - year: 2026
     papers:
@@ -53,8 +61,9 @@ full:
             name: "The 26th IEEE/ACM International Conference on Embedded Software (to appear)"
             proceedings: "IEEE/ACM EMSOFT"
           - type: journal
-            abbr: "TECS"
-            name: "ACM Transactions on Embedded Computing Systems (to appear)"
+            abbr: "TCAD"
+            name: "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (to appear)"
+        acceptance_rate: "26.6%"
 
       - title: "viNPU: Optimizing Vision Transformer Inference on Mobile NPUs"
         slug: vinpu
@@ -65,6 +74,7 @@ full:
         abbr: "EuroSys"
         type: conference
         proceedings: "ACM EuroSys"
+        acceptance_rate: "18.5% for the fall round"
         pdf: "https://dl.acm.org/doi/10.1145/3767295.3803619"
         thumbnail: "assets/img/publications/2026-eurosys-vinpu.png"
 
@@ -101,6 +111,7 @@ full:
         abbr: "MobiCom"
         type: conference
         proceedings: "ACM MobiCom"
+        acceptance_rate: "10.3% for the winter round"
         pdf: "https://dl.acm.org/doi/10.1145/3680207.3765252"
         thumbnail: "assets/img/publications/2025-mobicom-eos.png"
         video: "https://youtu.be/U9J5Cax3eL0"
@@ -114,6 +125,7 @@ full:
         abbr: "MobiCom"
         type: conference
         proceedings: "ACM MobiCom"
+        acceptance_rate: "10.3% for the winter round"
         pdf: "https://dl.acm.org/doi/10.1145/3680207.3765267"
         thumbnail: "assets/img/publications/2025-mobicom-vega.png"
         video: "https://youtu.be/rLd3ajRILws"
@@ -142,6 +154,7 @@ full:
           - type: journal
             abbr: "TECS"
             name: "ACM Transactions on Embedded Computing Systems, Vol. 24, No. 5s"
+        acceptance_rate: "27%"
         thumbnail: "assets/img/publications/2025-emsoft-ember.png"
         pdf: "https://dl.acm.org/doi/10.1145/3757918"
 
@@ -154,6 +167,7 @@ full:
         abbr: "MobiSys"
         type: conference
         proceedings: "ACM MobiSys"
+        acceptance_rate: "18.0%"
         pdf: "https://dl.acm.org/doi/10.1145/3711875.3729161"
         thumbnail: "assets/img/publications/2025-mobisys-aria.png"
         video: "https://youtu.be/kxos6AXShIU"
@@ -169,6 +183,7 @@ full:
         abbr: "INFOCOM"
         type: conference
         proceedings: "IEEE INFOCOM"
+        acceptance_rate: "19.6%"
         pdf: "https://ieeexplore.ieee.org/document/10621433"
         thumbnail: "assets/img/publications/2024-infocom-vulture.png"
         demo: "https://youtu.be/PY3IzOVTtBU"
@@ -184,6 +199,7 @@ full:
         abbr: "MobiSys"
         type: conference
         proceedings: "ACM MobiSys"
+        acceptance_rate: "20.7%"
         pdf: "https://dl.acm.org/doi/10.1145/3581791.3596851"
         thumbnail: "assets/img/publications/2023-mobisys-omnilive.png"
         teaser: "https://youtu.be/GfY0s3xcvb4"
@@ -196,6 +212,7 @@ full:
         abbr: "INFOCOM"
         type: conference
         proceedings: "IEEE INFOCOM"
+        acceptance_rate: "19.2%"
         thumbnail: "assets/img/publications/2023-infocom-crowapi.png"
         pdf: "https://ieeexplore.ieee.org/document/10228950/"
 
@@ -219,6 +236,7 @@ full:
         abbr: "INFOCOM"
         type: conference
         proceedings: "IEEE INFOCOM"
+        acceptance_rate: "19.7%"
         pdf: "https://ieeexplore.ieee.org/document/9488671"
 
       - title: "GAZEL: Runtime Gaze Tracking for Smartphones"
@@ -229,6 +247,7 @@ full:
         abbr: "PerCom"
         type: conference
         proceedings: "IEEE PerCom"
+        acceptance_rate: "10.6% for full papers"
         pdf: "https://ieeexplore.ieee.org/document/9439113"
 
   - year: 2019
@@ -241,6 +260,7 @@ full:
         abbr: "MobiCom"
         type: conference
         proceedings: "ACM MobiCom"
+        acceptance_rate: "19.0%"
         pdf: "https://dl.acm.org/doi/10.1145/3300061.3345449"
         video: "https://youtu.be/Kln7XbRSBX8"
 
@@ -252,6 +272,7 @@ full:
         abbr: "MobiSys"
         type: conference
         proceedings: "ACM MobiSys"
+        acceptance_rate: "22.7%"
         pdf: "https://dl.acm.org/doi/10.1145/3307334.3326075"
         video: "https://youtu.be/zUNttnaj5eY"
 
