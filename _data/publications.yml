@@ -30,7 +30,7 @@ full:
   - year: 2027
     papers:
       - title: "DRL-Driven Traffic-Aware MU-MIMO Scheduling for Immersive Video over Open RAN"
-        areas: ["Mobile immersive computing"]
+        areas: ["Mobile immersive computing", "ML for systems"]
         authors: "Jiongyu Dai, Seonghoon Park, Haining Wang, and Lingjia Liu"
         venue: "IEEE INFOCOM 2027 - IEEE Conference on Computer Communications"
         abbr: "INFOCOM"
