@@ -36,6 +36,7 @@ full:
         abbr: "INFOCOM"
         type: conference
         proceedings: "IEEE INFOCOM"
+        acceptance_rate: "16.8%"
       - title: "Marionette: Mobile-to-Mobile Live 3D Telepresence via Animatable Gaussian Avatars"
         slug: marionette
         areas: ["Mobile immersive computing", "On-device 3DGS"]
